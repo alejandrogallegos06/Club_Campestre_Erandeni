@@ -1,0 +1,21 @@
+# Entornos virtuales
+env/
+venv/
+ENV/
+
+# Archivos de Firebase (Privados)
+clubcampestreerandeni-b9470-firebase-adminsdk-fbsvc-3d48e33405.json
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Reportes generados (opcional, por si no quieres subir tus pruebas)
+Ventas_Erandeni.csv
+Menu_Erandeni.csv
+*.xlsx
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
